@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ask AI - ElectEd</title>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+  <nav>
+    <div class="logo">🗳️ ElectEd</div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="timeline.html">Timeline</a>
+      <a href="how-it-works.html">How It Works</a>
+      <a href="ask-ai.html" class="active">Ask AI</a>
+      <a href="quiz.html">Quiz</a>
+    </div>
+  </nav>
+
+  <!-- CHAT -->
+  <section id="chat">
+    <div class="section-title">🤖 Ask the Election Assistant</div>
+    <div class="section-sub">Type any question about elections</div>
+    <div class="chat-wrap">
+      <div class="chat-header">
+        <div class="chat-avatar">🗳️</div>
+        <div>
+          <div style="font-weight:700">ElectBot</div>
+          <div style="font-size:.8rem;color:#93c5fd">Always here to help</div>
+        </div>
+      </div>
+      <div class="chat-body" id="chatBody"></div>
+      <div class="quick-btns" id="quickBtns"></div>
+      <div class="chat-footer">
+        <input class="chat-input" id="chatInput" placeholder="e.g. How do I register to vote?"
+          onkeydown="if(event.key==='Enter')sendMsg()">
+        <button class="chat-send" onclick="sendMsg()">➤</button>
+      </div>
+    </div>
+  </section>
+
+  <footer>© 2025 ElectEd – Making Democracy Understandable for Everyone</footer>
+
+  <script src="js/script.js"></script>
+</body>
+
+</html>
